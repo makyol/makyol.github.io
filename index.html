@@ -1,69 +1,81 @@
-
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Mehmet Ali Akyol's personal webpage. ">
-    <meta name="author" content="">
-    <link rel="icon" href="fav.jpg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mehmet Ali Akyol, PhD. Beko R&D software engineer and researcher in connected appliances, energy flexibility, and applied data science.">
+  <title>Mehmet Ali Akyol, PhD</title>
+  <link rel="icon" href="fav.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="/">Mehmet Ali Akyol</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
+      <a href="mehmet-ali-akyol-cv.pdf">CV <span class="format">PDF</span></a>
+    </nav>
+  </header>
 
-    <title>Mehmet Ali Akyol</title>
-
-    <!-- Bootstrap core CSS -->
-    <link href="https://getbootstrap.com/docs/4.1/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom styles for this template -->
-    <link href="https://getbootstrap.com/docs/4.1/examples/cover/cover.css" rel="stylesheet">
-    <style media="screen">
-      .lead{
-        font-size: 1.2em;
-      }
-      a{
-        color: #9b9b9b;
-        border-bottom: 1px dotted #8fff93;
-      }
-    </style>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-7886013-73"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'UA-7886013-73');
-    </script>
-  </head>
-
-  <body class="text-center">
-
-    <div class="cover-container d-flex w-100 h-100 p-3 mx-auto flex-column">
-      <header class="masthead mb-auto" style="margin-bottom: 50px !important;">
-        <div class="inner">
-          <nav class="nav nav-masthead justify-content-center" style="float: none;">
-            <a class="nav-link active" href="/">Home</a>
-            <a class="nav-link" href="mehmet-ali-akyol-cv.pdf">Résumé (PDF)</a>
-          </nav>
+  <main id="main" class="wrap">
+    <section class="intro" aria-labelledby="name">
+      <div>
+        <p class="label">Senior Software Engineer, R&amp;D · Beko</p>
+        <h1 id="name">Mehmet Ali Akyol<span>, PhD</span></h1>
+        <p class="summary">I develop cloud software for connected appliances and contribute to research on demand response, energy flexibility, and applied machine learning.</p>
+        <p class="education">I earned my PhD in Information Systems at METU, where I developed methods and software for analyzing urban land-use mix from geospatial data.</p>
+        <div class="profile-links">
+          <a class="primary" href="mehmet-ali-akyol-cv.pdf">Download CV</a>
+          <a href="https://github.com/makyol">GitHub</a>
+          <a href="https://orcid.org/0000-0001-8196-946X">ORCID</a>
+          <a href="https://www.linkedin.com/in/mehmetaliakyol/">LinkedIn</a>
         </div>
-      </header>
+      </div>
+      <img src="profile.jpg" alt="Mehmet Ali Akyol" class="portrait" width="240" height="280">
+    </section>
 
-      <main role="main" class="inner cover">
-        <img class="img-fluid img-thumbnail" src="profile.jpg" alt="Mehmet Ali Akyol Profile Photo">
-        <h1 class="cover-heading">Mehmet Ali Akyol</h1>
-        <p class="lead">Senior Software Engineer, R&amp;D at Beko</p>
-        <p>I develop cloud software for connected appliances and contribute to research on demand response and energy management. My work spans IoT platforms, data science, and applied machine learning.</p>
-        <p>I earned a PhD and an MS in Information Systems from Middle East Technical University and a BS in Electrical and Electronics Engineering from Bilkent University. My doctoral research developed methods and software for analyzing urban land-use mix from geospatial data.</p>
-        <p><a href="https://open.metu.edu.tr/handle/11511/111295">Doctoral thesis</a> &middot; <a href="https://github.com/makyol">GitHub</a> &middot; <a href="https://orcid.org/0000-0001-8196-946X">ORCID</a></p>
-      </main>
-      <footer>
-        <p>
-          <a class="btn btn-secondary" target="_blank" href="mailto:aliakyol@metu.edu.tr?Subject=Hi">Contact me</a>
-        </p>
-      </footer>
-    </div>
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Horizon Europe projects</h2>
+      <div class="grid">
+        <article class="project">
+          <p class="label">Appliance–grid interoperability</p>
+          <h3>STUNNED</h3>
+          <p>I contribute through Beko to work on connecting smart appliances to energy flexibility systems. The project explores how shifts in appliance operation can support grid needs across residential, industrial, and commercial settings.</p>
+          <a href="https://stunned-project.eu/about/consortium/">Consortium and Beko contribution</a>
+          <a href="https://cordis.europa.eu/project/id/101172968">European Commission project record</a>
+        </article>
+        <article class="project">
+          <p class="label">Residential demand response</p>
+          <h3>DEDALUS</h3>
+          <p>I contributed through Arçelik to the project’s work on residential demand response. DEDALUS developed and tested approaches for shifting household energy demand while accounting for comfort and participation.</p>
+          <a href="https://dedalus-horizon.eu/dedalus-releases-final-resources-for-demand-response-innovation/">Project results and resources</a>
+          <a href="https://cordis.europa.eu/project/id/101103998">European Commission project record</a>
+        </article>
+      </div>
+    </section>
 
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <script src="https://getbootstrap.com/docs/4.1/assets/js/vendor/popper.min.js"></script>
-    <script src="https://getbootstrap.com/docs/4.1/dist/js/bootstrap.min.js"></script>
-  </body>
+    <section id="publications" aria-labelledby="publications-title">
+      <div class="section-head">
+        <h2 id="publications-title">Selected publications</h2>
+        <a href="https://orcid.org/0000-0001-8196-946X">ORCID profile</a>
+      </div>
+      <ul class="publications">
+        <li><time datetime="2026">2026</time><div><a href="https://doi.org/10.1109/ASYU71790.2026.11772179">Foundation Models for Cold-Start Electricity Load Forecasting: A Controlled Benchmark Against Lightweight Baselines</a><p>IEEE ASYU · Conference paper</p></div></li>
+        <li><time datetime="2026">2026</time><div><a href="https://www.researchgate.net/publication/407065191_A_Conceptual_Framework_for_AI-Driven_Demand_Response_Using_Smart_Home_Appliances">A Conceptual Framework for AI-Driven Demand Response Using Smart Home Appliances</a><p>ICADA · Conference paper</p></div></li>
+        <li><time datetime="2024">2024</time><div><a href="https://open.metu.edu.tr/handle/11511/111245">landusemix: A Python package for calculating land use mix</a><p>SoftwareX · Journal article · <a href="https://github.com/makyol/landusemix">Source code</a></p></div></li>
+        <li><time datetime="2024">2024</time><div><a href="https://open.metu.edu.tr/handle/11511/111253">Identification of Land Use Mix Using Point-Based Geospatial Data in Urban Areas</a><p>Applied Sciences · Journal article</p></div></li>
+        <li><time datetime="2024">2024</time><div><a href="https://open.metu.edu.tr/handle/11511/111295">Advanced Land Use Mix Analysis in Urban Areas Using Point-Based Data: Methods and Applications</a><p>Middle East Technical University · Doctoral thesis</p></div></li>
+        <li><time datetime="2019">2019</time><div>The Use of Big Mobile Data to Gain Multi-Layered Insights for Syrian Refugee Crisis<p>Guide to Mobile Data Analytics in Refugee Scenarios · Book chapter</p></div></li>
+        <li><time datetime="2017">2017</time><div>A Context Aware Notification Architecture Based on Distributed Focused Crawling in the Big Data Era<p>EMCIS · Conference paper</p></div></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <span>Mehmet Ali Akyol</span>
+    <a href="mailto:aliakyol@metu.edu.tr">Email</a>
+  </footer>
+</body>
 </html>
